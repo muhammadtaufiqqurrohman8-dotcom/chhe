@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Che3.o DIY – Aksesoris Handmade Sesuai Vibes-mu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav"><a class="logo" href="#" aria-label="Che3.o DIY, ke beranda"><img class="lf" src="images/logo-karakter.webp" alt="" width="36" height="52"><img src="images/logo-tulisan.webp" alt="Ch3e.o" width="124" height="44"></a><div class="links" id="links"><span class="pill" id="pill"></span><a href="#hero">Home</a><a href="#produk">Produk</a><a href="#hitung">Keranjang</a><a href="#konten">Konten</a><a href="#kontak">Pesan</a></div><div class="navr"><a class="cart" id="cart" href="#hitung" aria-label="Keranjang hitungan belanja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 016 0"/></svg><b id="cbadge">0</b></a><button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button></div><div class="prog" id="prog"></div></nav>
+
+<header class="hero wrap" id="hero">
+<div class="lock"><img class="herotxt" src="images/logo-tulisan.webp" alt="Ch3e.o" width="300" height="106"></div>
+<h1>Hai <span class="foil">Baddie</span>!!</h1>
+<p>Aksesoris handmade yang dirangkai sesuai vibes-mu hari ini. Pilih favoritmu, lalu pesan langsung lewat WhatsApp.</p>
+<a class="btn pink" href="#produk">Lihat produk</a>
+</header>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="produk"><div class="wrap">
+<h2 class="rv">Produk <span class="foil">unggulan</span></h2><p class="lead rv">Miringkan kartu dengan kursor, lalu tambahkan ke hitungan belanjamu.</p>
+<div class="cards" id="cards"></div></div></section>
+
+<section id="hitung"><div class="wrap cal">
+<div class="panel rv"><h2>Keranjang <span class="foil">belanja</span></h2><p class="lead">Tambah dari kartu produk atau atur di sini.</p><div id="rows"></div>
+<div class="total" id="sum">Rp0</div><div class="wabar"><button class="btn ghost" id="clr">Kosongkan</button> <a class="btn wa off" id="waorder" href="#" target="_blank" rel="noopener" aria-disabled="true">Lanjut ke WhatsApp</a></div><p class="wahint" id="wahint" aria-live="polite">Tambahkan produk dulu, lalu lanjut ke WhatsApp.</p></div>
+</div></section>
+
+<section id="konten"><div class="wrap">
+<h2 class="rv">Konten <span class="foil">kami</span></h2>
+<p class="lead rv">Intip proses merangkai dan unboxing di Instagram @ch3e.o. Ketuk kartu untuk menonton.</p>
+<!-- KONTEN VIDEO: taruh file video di folder images/ dengan nama reel-1.mp4, reel-2.mp4, dst (format MP4/H.264, rasio 9:16 disarankan). Video diputar langsung di website. Kalau file belum ada, tombol putar membuka link Instagram di data-ig. Mau tambah kartu? Salin satu blok <div class="reel"> sampai penutupnya, ganti nomor reel-N.mp4, judul, dan data-ig. -->
+<div class="reels rv">
+<button class="rbtn l" id="rl" type="button" aria-label="Geser ke kiri">&#8249;</button>
+<div class="track" id="track">
+ <div class="reel" data-ig="https://www.instagram.com/reel/DgbXaDCBlWg/?hvrq=a3k2dzNzdmh1em82/"><div class="rth t1"><video class="rvid" src="images/Reel1.mp4" playsinline loop preload="metadata" aria-label="Putar video Unboxing"></video><span class="rtag">Reel</span><button class="play" type="button" aria-label="Putar video Unboxing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="rcap"><span class="tag">Unboxing</span><b>Buka paket dari Ch3e.o Diy Dan isinya selucu ini💕</b><a class="rig" href="https://www.instagram.com/reel/DgbXaDCBlWg/?hvrq=a3k2dzNzdmh1em82/" target="_blank" rel="noopener">Lihat di Instagram &#8599;</a></div></div>
+ <div class="reel" data-ig="https://www.instagram.com/reel/Def-SedSNxP/?dmpr=MXBkdmxpYWZpc2VvNg=="><div class="rth t2"><video class="rvid" src="images/Reel2.mp4" playsinline loop preload="metadata" aria-label="Putar video Tutorial"></video><span class="rtag">Reel</span><button class="play" type="button" aria-label="Putar video Tutorial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="rcap"><span class="tag">Tutorial</span><b>GRWM & Tips Mix & Match aksesoris biar look enggak poloss!! 🤩</b><a class="rig" href="https://www.instagram.com/reel/Def-SedSNxP/?dmpr=MXBkdmxpYWZpc2VvNg==" target="_blank" rel="noopener">Lihat di Instagram &#8599;</a></div></div>
+ <div class="reel" data-ig="https://www.instagram.com/reel/Defud_8yqz5/?dmpr=MzJzNDNxdzVxdGhx"><div class="rth t3"><video class="rvid" src="images/Reel3.mp4" playsinline loop preload="metadata" aria-label="Putar video Behind the scenes"></video><span class="rtag">Reel</span><button class="play" type="button" aria-label="Putar video Behind the scenes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="rcap"><span class="tag">Behind the scenes</span><b>BUKTI NYATA DIPAKAI & DI SUKAI, MASIH RAGU?</b><a class="rig" href="https://www.instagram.com/reel/Defud_8yqz5/?dmpr=MzJzNDNxdzVxdGhx" target="_blank" rel="noopener">Lihat di Instagram &#8599;</a></div></div>
+ <div class="reel" data-ig="https://www.instagram.com/reel/Defuz15SpqJ/?fqnt=MW8yc2J5ZHd3bmcyeg=="><div class="rth t4"><video class="rvid" src="images/Reel4.mp4" playsinline loop preload="metadata" aria-label="Putar video Selengkapnya"></video><span class="rtag">Reel</span><button class="play" type="button" aria-label="Putar video Selengkapnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="rcap"><span class="tag">Review</span><b>Bukan cuma lucu buat cowo juga ada yang keren😎</b><a class="rig" href="https://www.instagram.com/reel/Defuz15SpqJ/?fqnt=MW8yc2J5ZHd3bmcyeg==" target="_blank" rel="noopener">Lihat di Instagram &#8599;</a></div></div>
+ <div class="reel" data-ig="https://www.instagram.com/reel/Debpp6myo06/?bqrl=MWE0MWF4dGRlcjR1bg=="><div class="rth t5"><video class="rvid" src="images/Reel5.mp4" playsinline loop preload="metadata" aria-label="Putar video Produk"></video><span class="rtag">Reel</span><button class="play" type="button" aria-label="Putar video Produk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="rcap"><span class="tag">Produk</span><b>Yuk Di pilihh Yang Ready juga Gak Kalahh lucuu😙😙😙</b><a class="rig" href="https://www.instagram.com/reel/Debpp6myo06/?bqrl=MWE0MWF4dGRlcjR1bg==" target="_blank" rel="noopener">Lihat di Instagram &#8599;</a></div></div>
+</div>
+<button class="rbtn r" id="rr" type="button" aria-label="Geser ke kanan">&#8250;</button>
+</div>
+<p style="text-align:center;margin:10px 0 0"><a class="btn pink" href="https://www.instagram.com/ch3e.o/" target="_blank" rel="noopener">Lihat semua di Instagram</a></p>
+</div></section>
+
+
+<section id="kontak"><div class="wrap cal">
+<div class="panel rv"><h2>Hubungi <span class="foil">kami</span></h2><p class="lead">Isi formulir, pesanmu langsung terbuka di WhatsApp.</p>
+<input id="fn" placeholder="Nama" aria-label="Nama"><select id="fp" aria-label="Produk"><option>Gelang</option><option>Keychain</option><option>Jam charm</option></select>
+<textarea id="fm" rows="3" placeholder="Pesan atau desain yang kamu mau" aria-label="Pesan"></textarea><button class="btn wa" id="send">Kirim ke WhatsApp</button></div>
+<div class="panel rv"><h2>Temukan <span class="foil">kami</span></h2><p class="lead">Pekalongan, Jawa Tengah.</p>
+<ul class="chn"><li><a href="https://www.instagram.com/ch3e.o/" target="_blank" rel="noopener"><i class="ic ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="#fff"/></svg></i><span><b>Instagram</b><small></small></span><em class="go" aria-hidden="true">&#8250;</em></a></li><li><a href="https://wa.me/6289504889936" target="_blank" rel="noopener"><i class="ic wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.3c.2 3.2 3 6 6.2 6.2l1.3-1.5-2.1-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2.1z" fill="#fff"/></svg></i><span><b>WhatsApp</b><small></small></span><em class="go" aria-hidden="true">&#8250;</em></a></li><li><a href="https://id.shp.ee/4pMck2sL" target="_blank" rel="noopener"><i class="ic shp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8h13.6l-1 12H6.2z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8V7a3 3 0 016 0v1" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M14.2 12.2c0-.8-.9-1.4-2.2-1.4s-2.1.6-2.1 1.3c0 1.9 4.4.8 4.4 3 0 .9-.9 1.6-2.3 1.6s-2.3-.5-2.5-1.4" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg></i><span><b>Shopee</b><small></small></span><em class="go" aria-hidden="true">&#8250;</em></a></li><li><a href="https://www.facebook.com/share/1ASS2RthTH/" target="_blank" rel="noopener"><i class="ic fcb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8.600v3h2.600V21z" fill="#fff"/></svg></i><span><b>Facebook</b><small></small></span><em class="go" aria-hidden="true">&#8250;</em></a></li><li><a href="https://www.google.com/maps?q=Pekalongan" target="_blank" rel="noopener"><i class="ic mp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 0112 0c0 4.7-6 10-6 10z" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.3" fill="#fff"/></svg></i><span><b>Peta lokasi</b><small>Pekalongan, Jawa Tengah</small></span><em class="go" aria-hidden="true">&#8250;</em></a></li></ul></div></div></section>
+
+<footer>
+<div class="wrap">
+<div class="fgrid">
+ <div class="fb1">
+  <img src="images/logo-tulisan.webp" alt="Ch3e.o" width="170" height="60">
+  <p>Che3.o DIY adalah usaha aksesoris handmade dari Pekalongan. Setiap gelang, cincin, kalung, dan anting dirangkai satu per satu sesuai vibes kamu.</p>
+  <a class="btn pink" href="https://www.instagram.com/ch3e.o/" target="_blank" rel="noopener">Ikuti @ch3e.o</a>
+ </div>
+ <div>
+  <h4>Jelajahi</h4>
+  <ul><li><a href="#hero">Home</a></li><li><a href="#produk">Produk</a></li><li><a href="#hitung">Hitung belanja</a></li><li><a href="#konten">Konten video</a></li><li><a href="#kontak">Kontak</a></li></ul>
+ </div>
+ <div>
+  <h4>Cara pesan</h4>
+  <ol><li>Pilih produk favoritmu.</li><li>Kirim pesananmu lewat WhatsApp.</li><li>Pengerjaan sekitar [2–3 hari].</li><li>Pesanan dikirim ke seluruh Indonesia.</li></ol>
+ </div>
+ <div>
+  <h4>Hubungi kami</h4>
+  <ul class="plain"><li><a class="fl" href="https://www.instagram.com/ch3e.o/" target="_blank" rel="noopener"><b>Instagram</b> @ch3e.o</a></li><li><a class="fl" href="https://wa.me/6289504889936" target="_blank" rel="noopener"><b>WhatsApp</b> 089504889936</a></li><li><a class="fl" href="https://id.shp.ee/4pMck2sL" target="_blank" rel="noopener"><b>Shopee</b>ch3e.o DIY</a></li><li><a class="fl" href="https://www.facebook.com/share/1ASS2RthTH/" target="_blank" rel="noopener"><b>Facebook</b>Cheo Diy</a></li></ul>
+ </div>
+</div>
+<div class="care"><b>Tips perawatan</b> Lepas aksesori saat mandi, berenang, atau berolahraga. Hindari parfum dan cairan kimia, lalu simpan di tempat kering agar manik dan benangnya awet.</div>
+<div class="fbot"><span>© 2026 Che3.o DIY. Semua hak dilindungi.</span><span>Dirangkai dengan sepenuh hati di Pekalongan.</span><button class="totop" id="totop" type="button">Kembali ke atas ↑</button></div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
