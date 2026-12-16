@@ -1,5 +1,5 @@
 document.documentElement.classList.add("js");
-const $=id=>document.getElementById(id),rp=n=>"Rp"+n.toLocaleString("id-ID"),WA="6281200000000";
+const $=id=>document.getElementById(id),rp=n=>"Rp"+n.toLocaleString("id-ID"),WA="6289504889936";
 const C={pink:"#FF6FA6",rose:"#FFB7D0",mint:"#9BE0B4",green:"#2E9B64",pearl:"#FBF3FA",leaf:"#C6EBA0"};
 const N={pink:"Pink",rose:"Pink muda",mint:"Hijau mint",green:"Hijau giok",pearl:"Mutiara",leaf:"Hijau daun"},K=Object.keys(C);
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
