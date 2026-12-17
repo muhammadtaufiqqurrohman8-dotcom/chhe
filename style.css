@@ -132,6 +132,7 @@ footer{background:var(--leaf);border-top:3px solid var(--pink);text-align:left;p
 .chn li i.ic.ig,.fi.ig{background:linear-gradient(45deg,#F9A03F,#E0457F 55%,#8A3FC7)}
 .chn li i.ic.wa,.fi.wa{background:#25D366}.chn li i.ic.shp{background:#EE4D2D}.chn li i.ic.fcb{background:#1877F2}
 .chn li i.ic.mp{background:var(--pink)}
+.chn li i.ic.tt{background:#111}
 .fgrid .plain a.fl{display:block}
 .ph3{position:relative;aspect-ratio:3/4;border-radius:20px;overflow:hidden;margin-bottom:12px;background:var(--blush)}
 .ph3 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card:hover .ph3 img{transform:scale(1.07)}
